@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intermediate HTML Exercise</title>
+</head>
+<body>
+
+    <!-- Header and Navigation Section -->
+    <header>
+        <p>Inside of header - let's add a navbar with some essential links</p>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Section -->
+    <main>
+        <h2>Here is the main section of our page - it consists of a new articles</h2>
+
+        <!-- Article 1 -->
+        <article>
+            <h3>Article 1 - 1995 was a pretty crazy year for programming languages!</h3>
+            <p>Don't believe me? Just check this table out:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Language</th>
+                        <th>Designed By</th>
+                        <th>First Appeared</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>C++</td>
+                        <td>Bjarne Stroustrup</td>
+                        <td>1983</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Guido van Rossum</td>
+                        <td>1991</td>
+                    </tr>
+                    <tr>
+                        <td>Ruby</td>
+                        <td>Yukihiro Matsumoto ("Matz")</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Brendan Eich</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>Java</td>
+                        <td>James Gosling</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>PHP</td>
+                        <td>Rasmus Lerdorf</td>
+                        <td>1995</td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+
+      
+    
+
+    <!-- Article 2 -->
+    <article>
+        <h3>Article 2 - Coming soon...</h3>
+        <h2>Contact us!</h2>
+
+        <form action="#" method="post">
+            <!-- General Information section, grouped with fieldset -->
+            <fieldset>
+                <legend>General Information</legend>
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first_name"><br>
+
+                <label for="last-name">Last Name:</label>
+                <input type="text" id="last-name" name="last_name"><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br>
+
+                <label for="dob">Date Of Birth:</label>
+                <input type="date" id="dob" name="date_of_birth"> (mm/dd/yyyy)
+            </fieldset>
+
+            <!-- Essential Questions section, grouped with another fieldset -->
+            <fieldset>
+                <legend>Essential Questions</legend>
+                <p>What kind of work do you need?</p>
+                <!-- Checkboxes for multiple selections -->
+                <label>Programming: <input type="checkbox" name="work_type" value="programming"></label><br>
+                <label>Design: <input type="checkbox" name="work_type" value="design"></label><br>
+                <label>Singing: <input type="checkbox" name="work_type" value="singing"></label><br>
+                <label>Comedy: <input type="checkbox" name="work_type" value="comedy"></label><br>
+
+                <p>How interested are you in our design skills?</p>
+                <!-- Radio buttons for a single selection from the group -->
+                <label>Very Low <input type="radio" name="design_interest" value="very_low"></label><br>
+                <label>Low <input type="radio" name="design_interest" value="low"></label><br>
+                <label>Medium <input type="radio" name="design_interest" value="medium"></label><br>
+                <label>High <input type="radio" name="design_interest" value="high"></label><br>
+                <label>Very High <input type="radio" name="design_interest" value="very_high"></label>
+            </fieldset>
+            
+            <!-- Submit button -->
+            <button type="submit">Submit me!</button>
+        </form>
+    </article>
+</main>
+<hr>
+
+           
+
+<hr>
+
+<!-- Footer Section -->
+<footer>
+    <p>Here is our footer - let's make sure we copyright &copy; this!</p>
+    <p>&copy; 2026 Developers Institute. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+
